@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Focus Sounds</title><link>https://www.seedr.cc/</link><atom:link href="https://riweth.github.io/focus-sounds/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Short instrumental tracks for focused work. A demo podcast made by Seedr.</description><language>en</language><itunes:author>Seedr</itunes:author><itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block><itunes:image href="https://riweth.github.io/focus-sounds/cover.jpg"/><itunes:category text="Music"/>
+<item><title>Rainy Window</title><guid isPermaLink="false">seedr-focus-sounds-06</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate><description>Instrumental track 6.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-06-rainy-window.mp3" length="2953047" type="audio/mpeg"/>
+<itunes:duration>180</itunes:duration><itunes:episode>6</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Inbox Hour</title><guid isPermaLink="false">seedr-focus-sounds-05</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate><description>Instrumental track 5.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-05-inbox-hour.mp3" length="3193045" type="audio/mpeg"/>
+<itunes:duration>195</itunes:duration><itunes:episode>5</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Afternoon Reset</title><guid isPermaLink="false">seedr-focus-sounds-04</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate><description>Instrumental track 4.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-04-afternoon-reset.mp3" length="2713050" type="audio/mpeg"/>
+<itunes:duration>165</itunes:duration><itunes:episode>4</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Deep Work</title><guid isPermaLink="false">seedr-focus-sounds-03</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate><description>Instrumental track 3.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-03-deep-work.mp3" length="3433044" type="audio/mpeg"/>
+<itunes:duration>210</itunes:duration><itunes:episode>3</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Slow Start</title><guid isPermaLink="false">seedr-focus-sounds-02</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate><description>Instrumental track 2.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-02-slow-start.mp3" length="2953045" type="audio/mpeg"/>
+<itunes:duration>180</itunes:duration><itunes:episode>2</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Morning Desk</title><guid isPermaLink="false">seedr-focus-sounds-01</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate><description>Instrumental track 1.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-01-morning-desk.mp3" length="2473047" type="audio/mpeg"/>
+<itunes:duration>150</itunes:duration><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
