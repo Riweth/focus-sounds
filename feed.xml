@@ -3,6 +3,10 @@
 <title>Focus Sounds</title><link>https://www.seedr.cc/</link><atom:link href="https://riweth.github.io/focus-sounds/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Short instrumental tracks for focused work. A demo podcast made by Seedr.</description><language>en</language><itunes:author>Seedr</itunes:author><itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block><itunes:image href="https://riweth.github.io/focus-sounds/cover.jpg"/><itunes:category text="Music"/>
+<item><title>Friday Wrap-up</title><guid isPermaLink="false">seedr-focus-sounds-07</guid>
+<pubDate>Mon, 28 Dec 2026 14:10:17 +0000</pubDate><description>Instrumental track 7.</description>
+<enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-07-friday-wrap-up.mp3" length="2793305" type="audio/mpeg"/>
+<itunes:duration>170</itunes:duration><itunes:episode>7</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Rainy Window</title><guid isPermaLink="false">seedr-focus-sounds-06</guid>
 <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate><description>Instrumental track 6.</description>
 <enclosure url="https://riweth.github.io/focus-sounds/focus-sounds-06-rainy-window.mp3" length="2953047" type="audio/mpeg"/>
